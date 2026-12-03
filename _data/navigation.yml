@@ -158,6 +158,8 @@ pages:
         url: /7010/slides/MLE1.pdf
       - title: 16 - MLE 2
         url: /7010/slides/MLE2.pdf
+      - title: 17 - Fixed Effects
+        url: /7010/slides/panel.pdf  
   - title: Computer Labs
     children:
       - title: "1. Intro to R and RStudio"
