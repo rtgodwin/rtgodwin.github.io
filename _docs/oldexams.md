@@ -204,3 +204,10 @@ Issues that arise in the multiple regression model:
 - How to subtract the averaged model to eliminate $m_i$
 - What is the within / fixed effects estimators, and how to construct them
 
+### Chapter 13
+- What is a limited dependent variable?
+- Why might LS not work for LDVs?
+- What is the interpretation of the $\beta$ in a linear probability model?
+- What might be a better model/method for a dependent variable that is binary?
+- What is the interpretation of the $\beta$ when the dependent variable is a count?
+- What might be a better model/method for dependent variable that is a count?
