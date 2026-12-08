@@ -111,3 +111,10 @@ For the final exam, ignore the following questions when you review past midterms
  - Fixing het.
  - The GLS estimator
  - Clustering (group sizes determine $P$ matrix, apply GLS directly)
+
+## Fixed Effects
+ - How fixed effects (or within differences) can fix a missing variable problem
+ - Some variables are "absorbed" by the fixed effects
+ - Equivalence of dummies and within differencing
+ - Role of FWL
+ - Two-way fixed effects
